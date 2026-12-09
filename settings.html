@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/src/assets/style.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canvas Game | Settings</title>
+</head>
+
+<body>
+  <div class="container">
+    <div>
+      <a href="/">Go Back</a>
+    </div>
+    <h1>Settings</h1>
+    <h2>Welcome to the settings page</h2>
+    <div>
+      <label for="nickname">Nickname</label>
+      <input type="text" id="nickname" placeholder="Enter your nickname" />
+    </div>
+    <br>
+    <div>
+      <div>
+        <img src="/public/default.jpg" id="profile-picture" alt="Profile Picture">
+      </div>
+      <input type="file" id="pfp" accept="image/*" />
+    </div>
+    <div>
+      <button type="submit" id="saveButton">Save Account</button>
+      <button type="submit" id="resetButton">Reset Account</button>
+    </div>
+  </div>
+  <script type="module" src="/src/settings.ts"></script>
+</body>
+
+</html>

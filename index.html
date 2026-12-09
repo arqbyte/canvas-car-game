@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/src/assets/style.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canvas Game | Home</title>
+</head>
+
+<body>
+  <div class="container">
+    <div>
+      <h1>Welcome to the Canvas Game!</h1>
+      <p>Click the button below to start playing.</p>
+    </div>
+    <div>
+      <div>
+        <img src="/default.jpg" id="profile-picture" alt="User Profile Picture" />
+        <p id="nickname">nickname</p>
+      </div>
+      <div>
+        <label for="winning-car">Winning Car</label>
+        <input type="number" min="1" max="5" value="2" id="winning-car" name="winning-car" required />
+        <button type="submit" id="startRaceButton">Start Race</button>
+        <button type="submit" id="resetRaceButton" hidden>Reset Race</button>
+      </div>
+      <div>
+        <button id="results-history-button">View Results History</button>
+        <a id="settings-button" href="/settings.html">Settings</a>
+      </div>
+    </div>
+    <div>
+      <p>Timer: <span id="timer">00:00</span></p>
+      <canvas id="canvas" width="1200" height="800">
+        Fallback canvas not supported on browser
+      </canvas>
+    </div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
